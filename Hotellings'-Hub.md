@@ -24,14 +24,14 @@ This software allows to define and display the contracts online, so that every c
 ## 1. Example Data 
 here airports in US partitioned in two contract regions (east / west)
 
-![example data for consumers in two price regions (west/east)](https://github.com/levabc123/Hotellings-Hub/blob/master/screenshot1.png)
+![example data for consumers in two price regions (west/east)](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot1.png)
 
 ## 2. Formula Caculator 
 with market prices as input, it calculates for every destination area the 
 final price as E=PxM+F(1+fi), where P,M and F are input and fi are the freight corrections to be defined
 by the standardized Hub conctract
 
-![Formula Calculator](https://github.com/levabc123/Hotellings-Hub/blob/master/screenshot2.png)
+![Formula Calculator](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot2.png)
 
 ## 3. 'Mouse Over' effect 
 shows particular prices for each area (further delivery details may be added)
