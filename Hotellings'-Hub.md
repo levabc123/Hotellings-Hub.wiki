@@ -41,7 +41,7 @@ shows particular prices for each area (further delivery details may be added)
 ## 4. Database 
 ![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot4.jpg)
 Tables:  
-punkte - contains the possible delivery area as circles  
+punkte - contains the possible delivery areas as circles  
 ALL2012 - all possible sites  
 ->companies - shall represent a very simple CRM system   
 ->site_types - classifies the possible delivery sites (e.g. airports, refineries, power plants,...)  
