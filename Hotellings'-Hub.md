@@ -37,3 +37,7 @@ by the standardized Hub conctract
 shows particular prices for each area (further delivery details may be added)
 
 ![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot3.png)
+
+## 4. Database 
+
+![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot4.jpg)
