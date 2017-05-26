@@ -36,4 +36,4 @@ by the standardized Hub conctract
 ## 3. 'Mouse Over' effect 
 shows particular prices for each area (further delivery details may be added)
 
-![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/screenshot3.png)
+![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot3.png)
