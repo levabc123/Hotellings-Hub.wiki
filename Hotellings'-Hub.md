@@ -39,6 +39,7 @@ shows particular prices for each area (further delivery details may be added)
 ![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot3.png)
 
 ## 4. Database 
+![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot4.jpg)
 Tables:  
 punkte - contains the possible delivery area as circles  
 ALL2012 - all possible sites  
@@ -49,13 +50,13 @@ regions - possible contract regiones names (their key is rgb color code)
 that shall be classified by colors; one ore more rectangulars of the same rgb code  
 define a region; each rectangular has a center (CenterN/CenterO)  
   
-Views:
+Views:  
 dist - calculates appoximate air distance between center of delivery area and the region center is
-is situated in
+is situated in  
 alpha - calculates appoximate angle between vector between center of delivery area and the region 
-center is is situated relative to straight east
-ALL2Point - maps all sites to all delivery areas it is situated in (using distance approximation)
-select_all - list of all sites
-select_biodiesel - list of all sites with type 'biodieselplant'
-select_airport - list of all sites with type 'airport'
-![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot4.jpg)
+center is is situated relative to straight east  
+ALL2Point - maps all sites to all delivery areas it is situated in (using distance approximation)  
+select_all - list of all sites  
+select_biodiesel - list of all sites with type 'biodieselplant'  
+select_airport - list of all sites with type 'airport'  
+
