@@ -46,9 +46,7 @@ ALL2012 - all possible sites
 ->companies - shall represent a very simple CRM system   
 ->site_types - classifies the possible delivery sites (e.g. airports, refineries, power plants,...)  
 regions - possible contract regiones names (their key is rgb color code)  
-->region_tiles - defines rectangulars by upper left point (p1N/p1O) and lower right point (p2N/P2O)  
-that shall be classified by colors; one ore more rectangulars of the same rgb code  
-define a region; each rectangular has a center (CenterN/CenterO)  
+->region_tiles - defines rectangulars by upper left point (p1N/p1O) and lower right point (p2N/P2O) that shall be classified by colors; one ore more rectangulars of the same rgb code define a contract region; each rectangular has a center (CenterN/CenterO), thus a region defined by several rectangulars has several centers(-> see dist,alpha);
   
 Views:  
 dist - calculates appoximate air distance between center of delivery area and the region center is
