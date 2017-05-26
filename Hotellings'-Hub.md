@@ -39,16 +39,16 @@ shows particular prices for each area (further delivery details may be added)
 ![Mouse Over effect](https://github.com/levabc123/Hotellings-Hub/blob/master/pictures/screenshot3.png)
 
 ## 4. Database 
-Tables:
-punkte - contains the possible delivery area as circles
-ALL2012 - all possible sites
-->companies - shall represent a very simple CRM system 
-->site_types - classifies the possible delivery sites (e.g. airports, refineries, power plants,...)
-regions - possible contract regiones names (their key is rgb color code)
-->region_tiles - defines rectangulars by upper left point (p1N/p1O) and lower right point (p2N/P2O)
-that shall be classified by colors; one ore more rectangulars of the same rgb code
-define a region; each rectangular has a center (CenterN/CenterO)
-
+Tables:  
+punkte - contains the possible delivery area as circles  
+ALL2012 - all possible sites  
+->companies - shall represent a very simple CRM system   
+->site_types - classifies the possible delivery sites (e.g. airports, refineries, power plants,...)  
+regions - possible contract regiones names (their key is rgb color code)  
+->region_tiles - defines rectangulars by upper left point (p1N/p1O) and lower right point (p2N/P2O)  
+that shall be classified by colors; one ore more rectangulars of the same rgb code  
+define a region; each rectangular has a center (CenterN/CenterO)  
+  
 Views:
 dist - calculates appoximate air distance between center of delivery area and the region center is
 is situated in
